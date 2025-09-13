@@ -2,6 +2,7 @@ import "../styles/globals.css";
 import { Orbitron } from "next/font/google";
 import { GameProvider } from "../context/ GameContext.js";
 import MusicToggle from "../components/MusicToggle.js"; // new client component
+import "mapbox-gl/dist/mapbox-gl.css";
 
 const orbitron = Orbitron({
   subsets: ["latin"],
